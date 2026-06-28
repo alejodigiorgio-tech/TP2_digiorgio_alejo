@@ -1,0 +1,70 @@
+    1  whoami
+    2  who
+    3  id
+    4  w
+    5  last
+    6  uname -a
+    7  cat /proc/cpuinfo
+    8  cat /proc/meminfo
+    9  cat /proc/partitions
+   10  free -h
+   11  df -h
+   12  lsb
+   13  lsb_release -a
+   14  lsblk
+   15  lscpu
+   16  ps aux 
+   17  top
+   18  fdisk 
+   19  fdisk -l
+   20  sudo fdisk -l
+   21  fdisk -l
+   22  sudo fdisk -l
+   23  sudo fdisk /dev/sdb
+   24  mkfs.ext4 /dev/sdb1
+   25  sudo mkfs.ext4 /dev/sdb1
+   26  sudo mkfs.ext4 /dev/sdb2
+   27  sudo mkfs.ext4 /dev/sdb5
+   28  sudo mkfs.ext4 /dev/sdb6
+   29  sudo mkdir -p  /mnt/{sdb1,sdb2,sdb5,sdb6}
+   30  sudo mount /dev/sdb1 /mnt/sdb1
+   31  sudo mount /dev/sdb1 /mnt/sdb2
+   32  sudo mount /dev/sdb2 /mnt/sdb5
+   33  sudo mount /dev/sdb1 /mnt/sdb1
+   34  sudo mount /dev/sdb5 /mnt/sdb5
+   35  sudo mount /dev/sdb6 /mnt/sdb6
+   36  df -h
+   37  sudo mkswap /dev/sdb3
+   38  frfee
+   39  free
+   40  sudo swapon /dev/sdb3
+   41  free
+   42  sudo fdisk -l
+   43  sudo fdisk /dev/sdc
+   44  free
+   45  free -h
+   46  sudo mkswap /dev/sdc1
+   47  sudo swapon /dev/sdc1
+   48  free -h
+   49  sudo fdisk /dev/sdd
+   50  lsblk
+   51  sudo fdisk /dev/sdd
+   52  sudo pvcreate /dev/sdc2 /dev/sdc3 /dev/sdc5 /dev/sdc6 /dev/sdd1 /dev/sdd2
+   53  sudo pvs
+   54  sudo vgcreate vg_datos /dev/sdd1 /dev/sdc2
+   55  sudo vgcreate vg_web /dev/sdd2
+   56  sudo vgs
+   57  sudo pvs
+   58  sudo lvcreate -L 1G vg_web -n lv_web1
+   59  sudo lvcreate -L 512M vg_web -n lv_web2
+   60  sudo lvcreate -L 512M vg_web -n lv_web3
+   61  [200~sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1~q
+   62  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   63  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   64  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   65  git clone https://github.com/alejodigiorgio-tech/TP2_digiorgio_alejo.git
+   66  cd TP2_digiorgio_alejo
+   67  sudo pvs > pvs.txt
+   68  sudo vgs > vgs.txt
+   69  sudo lvs > lvs.txt
+   70  history > historial_lvm.txt
